@@ -2,11 +2,7 @@ import { IItem, ItemCategory } from "./IItem";
 
 export class Book implements IItem{
     constructor(
-<<<<<<< HEAD
-        private bookTitle: string , 
-=======
         private bookTitle: string ,
->>>>>>> ass5v1
         private author: string,
         private genre: string,
         private format: string,

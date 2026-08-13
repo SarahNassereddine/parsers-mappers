@@ -1,15 +1,3 @@
-<<<<<<< HEAD
-import { id } from "../repository/IRepository";
-import { IdentifiableItem, ItemCategory } from "./IItem";
-import { IItem} from "./IItem";
-
-
-export class Cake implements IItem {
-    constructor(
-    private type: string,
-    private flavor: string,
-    private filling: string,
-=======
 import { IItem, ItemCategory } from "./IItem";
 
 export class Cake implements IItem{
@@ -17,7 +5,6 @@ export class Cake implements IItem{
     private type:string,
     private flavor:string,
     private filling:string,
->>>>>>> ass5v1
     private size:number,
     private layers: number,
     private frostingType:string,
@@ -87,48 +74,4 @@ export class Cake implements IItem{
     getPackagingType(): string {
         return this.packagingType;
     }
-<<<<<<< HEAD
-}
-
-export class IdentifiableCake extends Cake implements IdentifiableItem {
-    constructor(
-        private id: id,
-        type: string,
-        flavor: string,
-        filling: string,
-        size: number,
-        layers: number,
-        frostingType: string,
-        frostingFlavor: string,
-        decorationType: string,
-        decorationColor: string,
-        customMessage: string,
-        shape: string,
-        allergies: string,
-        specialIngredients: string,
-        packagingType: string
-    ) {
-        super(
-            type,
-            flavor,
-            filling,
-            size,
-            layers,
-            frostingType,
-            frostingFlavor,
-            decorationType,
-            decorationColor,
-            customMessage,
-            shape,
-            allergies,
-            specialIngredients,
-            packagingType
-        );
-    }
-
-    getId(): id {
-        return this.id;
-    }
-=======
->>>>>>> ass5v1
 }

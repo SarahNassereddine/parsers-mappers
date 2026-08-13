@@ -7,23 +7,13 @@ export class BookBuilder{
         private genre!: string;
         private format!: string;
         private language!: string;
-<<<<<<< HEAD
-        private publisher!: string; 
-        private specialEdition!: string;
-        private packaging!: string;
-    
-    public static newBuilder(): BookBuilder {
-        return new BookBuilder();
-    }
-
-=======
         private publisher!: string;
         private specialEdition!: string;
         private packaging!: string;
     public static newBuilder(): BookBuilder{
         return new BookBuilder();
     }  
->>>>>>> ass5v1
+
     setBookTitle(title: string): BookBuilder {
         this.bookTitle = title;
         return this;

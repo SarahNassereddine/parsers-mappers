@@ -8,8 +8,4 @@ export class InvalidItemException extends Error{
     constructor(message:string){
         super(message);
         this.name="InvalidItemException";
-<<<<<<< HEAD
     }}
-=======
-    }}
->>>>>>> ass5v1

@@ -8,11 +8,7 @@ export class ToyBuilder{
         private material!: string;
         private batteryRequired!: string;
         private educational! : string;
-<<<<<<< HEAD
-    public static newBuilder(): ToyBuilder {
-=======
     public static newBuilder():ToyBuilder{
->>>>>>> ass5v1
         return new ToyBuilder();
     }
     setType(type: string): ToyBuilder {
@@ -54,11 +50,7 @@ export class ToyBuilder{
         this.educational
         ];
     for(const property of requiredProperties){
-<<<<<<< HEAD
-         if(property===null || property===undefined){
-=======
          if(property===null ||property===undefined){
->>>>>>> ass5v1
                 logger.error("Missing required properties, could not build a toy");
                 throw new Error("Missing requiered properties");
             }

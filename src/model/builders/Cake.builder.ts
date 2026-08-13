@@ -1,9 +1,5 @@
 import logger from "../../logger/logger";
-<<<<<<< HEAD
-import { Cake, IdentifiableCake } from "../cake.model";
-=======
 import { Cake } from "../cake.model";
->>>>>>> ass5v1
 
 export class CakeBuilder {
      private type!:string; 
@@ -21,12 +17,8 @@ export class CakeBuilder {
     private allergies!: string;
     private specialIngredients!:string;
     private packagingType!:string;
-<<<<<<< HEAD
-    public static newBuilder(): CakeBuilder {
-=======
 
     public static newBuilder(): CakeBuilder{
->>>>>>> ass5v1
         return new CakeBuilder();
     }
     setType(type: string): CakeBuilder {
@@ -118,11 +110,7 @@ export class CakeBuilder {
         for(const property of requiredProperties){
             if(property===null || property===undefined){
                 logger.error("Missing required properties, could not build a cake");
-<<<<<<< HEAD
-                throw new Error("Missing required properties"); // mamnou3 yred null la property ->error
-=======
                 throw new Error("Missing requiered properties"); // mamnou3 yred null la property ->error
->>>>>>> ass5v1
             }}
         return new Cake(this.type,
             this.flavor,
@@ -140,45 +128,3 @@ export class CakeBuilder {
             this.packagingType);
         }
     }
-<<<<<<< HEAD
-
-    export class identifiableCakeBuilder{
-        private id!:string;
-        private cake!: Cake;
-        static newBuilder(){
-            return new identifiableCakeBuilder();
-        }
-        setId(id: string): identifiableCakeBuilder {
-            this.id = id;
-            return this;
-        }
-        setCake(cake: Cake): identifiableCakeBuilder {
-            this.cake = cake;
-            return this;
-        }
-
-        build(): IdentifiableCake{
-            if(!this.id || !this.cake){
-                logger.error("missing required properties, could not build an identifiable cake.");
-                throw new Error("missing required properties");
-            }
-            return new IdentifiableCake(
-                this.id,
-                this.cake.getType(),
-                this.cake.getFlavor(),
-                this.cake.getFilling(),
-                this.cake.getSize(),
-                this.cake.getLayers(),
-                this.cake.getFrostingType(),
-                this.cake.getFrostingFlavor(),
-                this.cake.getDecorationType(),
-                this.cake.getDecorationColor(),
-                this.cake.getCustomMessage(),
-                this.cake.getShape(),
-                this.cake.getAllergies(),
-                this.cake.getSpecialIngredients(),
-                this.cake.getPackagingType());
-        }
-    }
-=======
->>>>>>> ass5v1

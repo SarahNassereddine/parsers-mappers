@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-import { IItem, ItemCategory } from "./item.model";
-=======
 import { IItem, ItemCategory } from "./IItem";
->>>>>>> ass5v1
 
 export class Toy implements IItem{
     constructor(

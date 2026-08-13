@@ -54,8 +54,6 @@ describe("json parser:", ()=>{
         expect(data).toBeDefined();
         expect(data).toEqual([]); // Expect an empty array for an empty JSON file
     });
-<<<<<<< HEAD
-=======
     it('should parse boolean json', async () => {
   const filePath = await createParserFile(dummyFilesDir,'boolean.json', 'true');
   const data = await parseJSON(filePath);
@@ -79,7 +77,6 @@ it('should parse null json', async () => {
   const data = await parseJSON(filePath);
   expect(data).toBe(null);
 });
->>>>>>> ass5v1
  afterAll(() => {
     // Clean up the directory containing dummy files creates during tests.
   

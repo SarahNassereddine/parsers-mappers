@@ -1,15 +1,6 @@
 import { BookBuilder } from "../model/builders/Book.builder";
 import { Book } from "../model/book.model";
 import { IMapper } from "./IMapper";
-<<<<<<< HEAD
-export class JSONBookMapper implements IMapper<any, Book> {
-    map(data: { [key: string]: string }): Book {
-        
-        return BookBuilder.newBuilder()
-            .setBookTitle(data["Book Title"]) // to adapt headers in json headers(+[] to handle spaces)
-            .setAuthor(data["Author"])
-            .setGenre(data["Genre"]) 
-=======
 
 export class JSONBookMapper implements IMapper<Record<string, string>, Book> {
     map(data: Record<string, string>): Book {
@@ -17,7 +8,6 @@ export class JSONBookMapper implements IMapper<Record<string, string>, Book> {
             .setBookTitle(data["Book Title"]) // to adapt headers in json headers(+[] to handle spaces)
             .setAuthor(data["Author"])
             .setGenre(data["Genre"])
->>>>>>> ass5v1
             .setFormat(data["Format"])
             .setLanguage(data["Language"])
             .setPublisher(data["Publisher"])
@@ -26,11 +16,7 @@ export class JSONBookMapper implements IMapper<Record<string, string>, Book> {
             .build();
     }
 
-<<<<<<< HEAD
-    reverseMap(book: Book): { [key: string]: string } {
-=======
     reverseMap(book: Book): Record<string, string> {
->>>>>>> ass5v1
         return {
             "Book Title": book.getBookTitle(),
             "Author": book.getAuthor(),
@@ -43,7 +29,3 @@ export class JSONBookMapper implements IMapper<Record<string, string>, Book> {
         };
     }
 }
-<<<<<<< HEAD
-
-=======
->>>>>>> ass5v1
